@@ -1,0 +1,43 @@
+{
+  "judul": "Pilih paket yang pas",
+  "keterangan": "Harga akhir tergantung durasi footage dan tingkat kerumitan. Kirim brief untuk penawaran pasti.",
+  "paket": [
+    {
+      "nama": "Satuan Reels / TikTok",
+      "harga": "Rp50–200rb",
+      "satuan": "per video",
+      "label": "",
+      "isi": [
+        "Durasi sampai 90 detik",
+        "Subtitle dan sound effect",
+        "2× revisi"
+      ],
+      "tombol": "Pesan satuan"
+    },
+    {
+      "nama": "Paket bulanan kreator",
+      "harga": "Rp1,2–1,6jt",
+      "satuan": "per bulan",
+      "label": "Paling hemat",
+      "isi": [
+        "Jadwal posting rutin tiap minggu",
+        "Gaya subtitle konsisten",
+        "Prioritas antrean",
+        "2× revisi tiap video"
+      ],
+      "tombol": "Ambil paket"
+    },
+    {
+      "nama": "Video YouTube",
+      "harga": "Rp150–500rb",
+      "satuan": "per video",
+      "label": "",
+      "isi": [
+        "B-roll dan lower third",
+        "Struktur untuk retensi",
+        "2× revisi"
+      ],
+      "tombol": "Pesan YouTube"
+    }
+  ]
+}

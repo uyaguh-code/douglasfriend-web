@@ -1,0 +1,21 @@
+{
+  "judul": "Pertanyaan umum",
+  "daftar": [
+    {
+      "tanya": "Bagaimana cara mengirim footage?",
+      "jawab": "Upload footage ke Google Drive atau WeTransfer, lalu kirim link-nya lewat WhatsApp bersama contoh video referensi."
+    },
+    {
+      "tanya": "Berapa lama pengerjaannya?",
+      "jawab": "Tergantung durasi dan kerumitan. Waktu pengerjaan disepakati di awal sebelum saya mulai mengedit."
+    },
+    {
+      "tanya": "Berapa kali bisa revisi?",
+      "jawab": "Setiap video mendapat dua putaran revisi. Tulis catatan beserta timecode supaya revisinya tepat sasaran."
+    },
+    {
+      "tanya": "Bisa mengerjakan animasi atau motion graphic saja?",
+      "jawab": "Bisa. Saya mengerjakan intro logo, animasi teks, dan elemen 3D secara terpisah dari editing video."
+    }
+  ]
+}

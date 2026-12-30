@@ -1,0 +1,225 @@
+backend:
+  name: github
+  repo: __REPO__
+  branch: __BRANCH__
+
+media_folder: public/media
+public_folder: /media
+
+collections:
+  - name: isi
+    label: Isi Website
+    files:
+      - name: hero
+        label: "Bagian Atas"
+        file: content/hero.json
+        fields:
+          - name: judul_awal
+            label: "Judul, awal"
+            widget: string
+          - name: kata
+            label: "Kata yang berganti"
+            widget: list
+            hint: "Pisahkan dengan koma"
+          - name: judul_akhir
+            label: "Judul, akhir"
+            widget: string
+          - name: deskripsi
+            label: "Deskripsi"
+            widget: text
+          - name: tombol
+            label: "Tulisan tombol"
+            widget: string
+          - name: fakta
+            label: "Baris fakta"
+            widget: string
+          - name: pita
+            label: "Tulisan berjalan"
+            widget: list
+            hint: "Pisahkan dengan koma"
+      - name: karya
+        label: "Karya / Video"
+        file: content/karya.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: keterangan
+            label: "Keterangan"
+            widget: string
+          - name: daftar
+            label: "Daftar video"
+            widget: list
+            label_singular: "Video"
+            summary: "{{fields.judul}}"
+            min: 1
+            fields:
+              - name: judul
+                label: "Judul"
+                widget: string
+              - name: jenis
+                label: "Jenis konten"
+                widget: string
+              - name: video
+                label: "Video lengkap (MP4)"
+                widget: file
+                hint: "Kompres dulu, usahakan di bawah 20 MB"
+                accept: video/mp4
+              - name: cover
+                label: "Gambar cover"
+                widget: image
+              - name: cuplikan
+                label: "Cuplikan 8 detik (opsional)"
+                widget: file
+                required: false
+                accept: video/mp4
+                hint: "Kalau kosong, dipakai 8 detik pertama video lengkap"
+              - name: durasi
+                label: "Durasi"
+                widget: string
+                hint: "Contoh: 00:46"
+                pattern: ['^\d{1,2}:\d{2}$', "Tulis seperti 00:46"]
+              - name: link
+                label: "Link Instagram"
+                widget: string
+                pattern: ['^https://', "Harus diawali https://"]
+      - name: layanan
+        label: "Layanan"
+        file: content/layanan.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: daftar
+            label: "Daftar layanan"
+            widget: list
+            label_singular: "Layanan"
+            summary: "{{fields.nama}}"
+            fields:
+              - name: nama
+                label: "Nama"
+                widget: string
+              - name: format
+                label: "Format"
+                widget: string
+              - name: deskripsi
+                label: "Deskripsi"
+                widget: text
+              - name: tag
+                label: "Tag (opsional)"
+                widget: string
+                required: false
+              - name: gambar
+                label: "Ilustrasi"
+                widget: select
+                options: [reels, youtube, iklan, "3d"]
+      - name: alur
+        label: "Alur Kerja"
+        file: content/alur.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: langkah
+            label: "Langkah (harus 4)"
+            widget: list
+            label_singular: "Langkah"
+            summary: "{{fields.nama}}"
+            min: 4
+            max: 4
+            fields:
+              - name: nama
+                label: "Nama"
+                widget: string
+              - name: deskripsi
+                label: "Deskripsi"
+                widget: text
+      - name: harga
+        label: "Harga"
+        file: content/harga.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: keterangan
+            label: "Keterangan"
+            widget: text
+          - name: paket
+            label: "Paket"
+            widget: list
+            label_singular: "Paket"
+            summary: "{{fields.nama}}"
+            fields:
+              - name: nama
+                label: "Nama paket"
+                widget: string
+              - name: harga
+                label: "Harga"
+                widget: string
+              - name: satuan
+                label: "Satuan"
+                widget: string
+                hint: "Contoh: per video"
+              - name: label
+                label: "Label sorotan (opsional)"
+                widget: string
+                required: false
+                hint: "Kalau diisi, paket ini disorot"
+              - name: isi
+                label: "Isi paket"
+                widget: list
+                hint: "Pisahkan dengan koma"
+              - name: tombol
+                label: "Tulisan tombol"
+                widget: string
+      - name: software
+        label: "Software"
+        file: content/software.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: daftar
+            label: "Daftar software"
+            widget: list
+            hint: "Pisahkan dengan koma"
+      - name: faq
+        label: "FAQ"
+        file: content/faq.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: daftar
+            label: "Pertanyaan"
+            widget: list
+            label_singular: "Pertanyaan"
+            summary: "{{fields.tanya}}"
+            fields:
+              - name: tanya
+                label: "Pertanyaan"
+                widget: string
+              - name: jawab
+                label: "Jawaban"
+                widget: text
+      - name: kontak
+        label: "Kontak"
+        file: content/kontak.json
+        fields:
+          - name: judul
+            label: "Judul bagian"
+            widget: string
+          - name: keterangan
+            label: "Keterangan"
+            widget: text
+          - name: whatsapp
+            label: "Nomor WhatsApp"
+            widget: string
+            hint: "Contoh: 0816-1788-2131"
+          - name: email
+            label: "Email"
+            widget: string
+          - name: instagram
+            label: "Username Instagram"
+            widget: string
+            hint: "Tanpa @"

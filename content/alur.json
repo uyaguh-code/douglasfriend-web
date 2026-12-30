@@ -1,0 +1,21 @@
+{
+  "judul": "Dari brief sampai siap upload",
+  "langkah": [
+    {
+      "nama": "Brief",
+      "deskripsi": "Kirim footage lewat Google Drive dan contoh video yang kamu suka."
+    },
+    {
+      "nama": "Rough cut",
+      "deskripsi": "Saya susun alur, hook, dan pacing, lalu kirim link draft pertama."
+    },
+    {
+      "nama": "Revisi",
+      "deskripsi": "Beri catatan beserta timecode-nya. Dua putaran revisi sudah termasuk."
+    },
+    {
+      "nama": "Final export",
+      "deskripsi": "File resolusi penuh siap upload ke Instagram, TikTok, atau YouTube."
+    }
+  ]
+}

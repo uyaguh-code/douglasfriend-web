@@ -1,0 +1,33 @@
+{
+  "judul": "Yang bisa saya kerjakan",
+  "daftar": [
+    {
+      "nama": "Reels & TikTok",
+      "format": "9:16, 15–90 detik",
+      "deskripsi": "Jump cut cepat, hook di detik awal, subtitle animasi, dan sound effect yang pas.",
+      "tag": "Caption, zoom punch-in, SFX",
+      "gambar": "reels"
+    },
+    {
+      "nama": "Video YouTube",
+      "format": "16:9, 8–30 menit",
+      "deskripsi": "Struktur cerita yang menjaga retensi, b-roll, lower third, dan potongan Shorts.",
+      "tag": "",
+      "gambar": "youtube"
+    },
+    {
+      "nama": "Iklan & brand",
+      "format": "1:1, 4:5, 9:16",
+      "deskripsi": "Video produk dan iklan Meta atau TikTok Ads dengan beberapa variasi hook.",
+      "tag": "",
+      "gambar": "iklan"
+    },
+    {
+      "nama": "Motion & 3D",
+      "format": "Semua format",
+      "deskripsi": "Animasi teks, intro logo, karakter dan elemen 3D untuk memperkuat konten.",
+      "tag": "After Effects, Alight Motion, Blender",
+      "gambar": "3d"
+    }
+  ]
+}

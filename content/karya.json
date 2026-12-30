@@ -1,0 +1,42 @@
+{
+  "judul": "Hasil edit yang sudah tayang",
+  "keterangan": "Klik salah satu untuk menonton penuh dengan suara.",
+  "daftar": [
+    {
+      "judul": "Trading pakai bahasa dapur",
+      "jenis": "Edukasi trading",
+      "video": "/media/ig1.mp4",
+      "cover": "/media/ig1.jpg",
+      "cuplikan": "/media/prev/ig1.mp4",
+      "durasi": "00:46",
+      "link": "https://www.instagram.com/reel/DgHLceryRPH/"
+    },
+    {
+      "judul": "Fakta aneh: pisang itu buah beri",
+      "jenis": "Animasi 3D edukasi",
+      "video": "/media/ig4.mp4",
+      "cover": "/media/ig4.jpg",
+      "cuplikan": "/media/prev/ig4.mp4",
+      "durasi": "00:43",
+      "link": "https://www.instagram.com/reel/DgCvEZJPs0w/"
+    },
+    {
+      "judul": "Cara cari koin sebelum naik",
+      "jenis": "Edukasi crypto",
+      "video": "/media/ig2.mp4",
+      "cover": "/media/ig2.jpg",
+      "cuplikan": "/media/prev/ig2.mp4",
+      "durasi": "00:52",
+      "link": "https://www.instagram.com/reel/DfM7Zuet6Uu/"
+    },
+    {
+      "judul": "Suku bunga & CPI di papan tulis",
+      "jenis": "Edukasi ekonomi",
+      "video": "/media/ig3.mp4",
+      "cover": "/media/ig3.jpg",
+      "cuplikan": "/media/prev/ig3.mp4",
+      "durasi": "02:33",
+      "link": "https://www.instagram.com/reel/DfRYlSFRLBI/"
+    }
+  ]
+}
